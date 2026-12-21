@@ -1,5 +1,5 @@
 {
-  "version": "1.0.34",
+  "version": "1.0.35",
   "devDependencies": {
     "@types/node": "26.6.7",
     "gray-matter": "4.0.3",
