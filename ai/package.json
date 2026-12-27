@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "opencode": "cd .. && opencode",
+    "update": "npx npm-check-updates --interactive"
+  },
+  "devDependencies": {
+    "@opencode/cli": "2.6.7"
+  }
+}
