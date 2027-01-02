@@ -5,6 +5,9 @@
     "update": "npx npm-check-updates --interactive"
   },
   "devDependencies": {
-    "@opencode/cli": "2.6.7"
+    "@opencode/cli": "2.7.0"
+  },
+  "allowScripts": {
+    "@opencode/cli@2.7.0": true
   }
 }
